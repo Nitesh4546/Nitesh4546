@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nitesh Nunia</h1>
 <h3 align="center">A passionate developer from India</h3>
 
-- 🌱 I’m currently learning **Express, Django**
+- 🌱 I’m currently learning **Express, Django, AI Frameworks/Libraries**
 
 - ⚡ Fun fact **I use linux as primary OS(i use arch btw) 😜**
 
